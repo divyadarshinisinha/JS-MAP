@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Functions</title>
+    <style>
+        .active {
+            color:red;
+            padding: 10px 14px;
+            border: 3px solid whitesmoke;
+            max-width: fit-content;
+            border-radius: 4px;
+            transition: all;
+            background-color: lightpink;
+        }
+    </style>
+</head>
+<body>
+       <p>[12, 73, 89, 9, 5, 98, 32]</p>
+
+       <button onclick="sortAsc(event)">Ascending</button>
+       <p id="asc"></p>
+
+       <button onclick="sortDesc(event)">Decending</button>
+       <p id="desc"></p>
+
+       <script>
+        const data = [12, 73, 89, 9, 5, 98, 32];
+
+
+        function sortAsc(event) {
+            event.preventDefault();
+            data.sort((a,b) => a - b);
+            document.getElementById("asc").innerHTML = data;
+            document.getElementById("asc").classList.add("active");
+        }
+
+
+        function sortDesc(event) {
+            event.preventDefault();
+            data.sort((a,b) => b - a);
+            document.getElementById("desc").innerHTML = data;
+            document.getElementById("desc").classList.add("active");
+        }
+       </script>
+</body>
+</html>
